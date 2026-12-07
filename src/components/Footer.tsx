@@ -1,16 +1,20 @@
 import React from "react";
-import GitHubIcon from '@mui/icons-material/GitHub';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import '../assets/styles/Footer.scss'
+import GitHubIcon from "@mui/icons-material/GitHub";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
 function Footer() {
   return (
-    <footer>
-      <div>
-        <a href="https://github.com/Na-bee-n" target="_blank" rel="noreferrer"><GitHubIcon/></a>
-        <a href="https://www.linkedin.com/in/nabin-shrestha-8b746a217/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
+    <footer className="site-footer">
+      <a className="footer-brand" href="#about">NS<span></span></a>
+      <p>Designed and built by Nabin Shrestha <span>·</span> Kathmandu, Nepal</p>
+      <div className="footer-socials">
+        <a href="https://github.com/Na-bee-n" target="_blank" rel="noreferrer" aria-label="GitHub">
+          <GitHubIcon />
+        </a>
+        <a href="https://www.linkedin.com/in/nabinshrestha2002" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <LinkedInIcon />
+        </a>
       </div>
-      <p>A portfolio designed & built by <a href="https://github.com/Na-bee-n/react-portfolio-template" target="_blank" rel="noreferrer">Nabin Shrestha</a> with 💜</p>
     </footer>
   );
 }

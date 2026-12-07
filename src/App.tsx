@@ -1,14 +1,14 @@
-import React, {useState, useEffect} from "react";
+import React, {useState} from "react";
 import {
   Main,
   Timeline,
   Expertise,
   Project,
+  Credentials,
   Contact,
   Navigation,
   Footer,
 } from "./components";
-import FadeIn from './components/FadeIn';
 import './index.scss';
 
 function App() {
@@ -22,20 +22,17 @@ function App() {
         }
     }
 
-    useEffect(() => {
-        window.scrollTo({top: 0, left: 0, behavior: 'smooth'});
-      }, []);
-
     return (
     <div className={`main-container ${mode === 'dark' ? 'dark-mode' : 'light-mode'}`}>
         <Navigation parentToChild={{mode}} modeChange={handleModeChange}/>
-        <FadeIn transitionDuration={700}>
+        <main>
             <Main/>
-            {/* <Expertise/> */}
             <Timeline/>
             <Project/>
+            <Expertise/>
+            <Credentials/>
             <Contact/>
-        </FadeIn>
+        </main>
         <Footer />
     </div>
     );

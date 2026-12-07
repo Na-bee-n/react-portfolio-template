@@ -1,108 +1,88 @@
 import React from "react";
-import '@fortawesome/free-regular-svg-icons'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faBriefcase } from '@fortawesome/free-solid-svg-icons';
-import { VerticalTimeline, VerticalTimelineElement }  from 'react-vertical-timeline-component';
-import 'react-vertical-timeline-component/style.min.css';
-import '../assets/styles/Timeline.scss'
+import "../assets/styles/Timeline.scss";
+
+const roles = [
+  {
+    role: "Associate AI Engineer",
+    company: "Asterdio Inc.",
+    location: "Lalitpur, Nepal",
+    dates: "Oct 2025 – Apr 2026",
+    description:
+      "Contributed to AI-powered applications and backend workflows for real-world business use cases.",
+    work: [
+      {
+        title: "Meromoto Car Valuation System",
+        detail:
+          "Built a vehicle data collection pipeline with web scraping and embedding-based similarity search to find comparable listings and estimate fair market prices in Nepal.",
+      },
+      {
+        title: "Auto24 / Bproperty Translation Module",
+        detail:
+          "Developed an LLM workflow that translates administrator-created blog content into five languages while preserving context, integrated into the administration workflow.",
+      },
+      {
+        title: "AsterQ",
+        detail:
+          "Contributed to a conversational database assistant with clarification handling, controlled SQL execution, persistent conversation context, and server-sent event streaming.",
+      },
+    ],
+  },
+  {
+    role: "AI Intern",
+    company: "Asterdio Inc.",
+    location: "Lalitpur, Nepal",
+    dates: "Jul 2025 – Sep 2025",
+    description:
+      "Designed an end-to-end conversational question-answering agent exposed through REST APIs using FastAPI. Reviewed contemporary AI research and worked in Agile sprints using Git, GitHub, and Docker.",
+  },
+  {
+    role: "Cloud Apprentice",
+    company: "TekBay Digital Solutions Pvt. Ltd.",
+    location: "Lalitpur, Nepal",
+    dates: "May 2026 – Jul 2026",
+    description:
+      "Completed a two-month cloud apprenticeship focused on AWS Certified Solutions Architect – Associate preparation, including practical labs on cloud architecture and AWS services.",
+  },
+];
 
 function Timeline() {
   return (
-    <div id="history">
-      <div className="items-container">
-        <h1>Achievements</h1>
-        <VerticalTimeline>
-
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
-            contentArrowStyle={{ borderRight: '7px solid  white' }}
-            date="May 2024-Present"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Complete Data Science, Machine Learning, DL, NLP Bootcamp</h3>
-            <h4 className="vertical-timeline-element-subtitle">Udemy</h4>
-            <p>
-
-            </p>
-          </VerticalTimelineElement>
-
-
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
-            contentArrowStyle={{ borderRight: '7px solid  white' }}
-            date="August 2023 - March 2024"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Data Engineering</h3>
-            <h4 className="vertical-timeline-element-subtitle">Datacamp & Linkedn learning</h4>
-            <p>
-              <p>- Linear Algebra</p>
-              <p>- Numpy, Pandas, Seaborn, Scikit-learn</p>
-              <p>- Probability & Statistics</p>
-              <p>- Data Mining</p>
-            </p>
-          </VerticalTimelineElement>
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="January-July, 2023"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Intermediate Spreadsheets</h3>
-            <h4 className="vertical-timeline-element-subtitle">Datacamp</h4>
-            <p>
-              Data analysis, manipulations & Visualization on Excel.
-            </p>
-          </VerticalTimelineElement>
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="June 2022"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">PCB Design and Fabrication</h3>
-            <h4 className="vertical-timeline-element-subtitle">IOE Thapathali Campus, Nepal</h4>
-            <p>
-              Design a motor circuit using Proteus Software and Fabricated using Glossy paper.
-            </p>
-          </VerticalTimelineElement>
-          {/* <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="2020 - 2020"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Data Analyst Intern</h3>
-            <h4 className="vertical-timeline-element-subtitle">Tokyo, Japan</h4>
-            <p>
-              Automation, Data Governance, Statistical Analysis
-            </p>
-          </VerticalTimelineElement> */}
-
-          <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="7-8 Feb, 2020"
-            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">National Level Mathematics Quiz</h3>
-            <h4 className="vertical-timeline-element-subtitle">Xavier International College, Kathmandu Nepal</h4>
-            <p>
-              Secured 4<sup>th</sup>position.
-            </p>
-          </VerticalTimelineElement>
-
-
-
-
-
-        </VerticalTimeline>
+    <section className="section experience-section" id="experience">
+      <div className="section-heading">
+        <p className="eyebrow">WHERE I’VE CONTRIBUTED</p>
+        <h2>Experience</h2>
+        <p className="section-lead">
+          Working across applied AI, language models, and cloud fundamentals.
+        </p>
       </div>
-    </div>
+      <div className="experience-list">
+        {roles.map((item) => (
+          <article className="experience-card" key={`${item.company}-${item.role}`}>
+            <div className="experience-marker" aria-hidden="true"><span /></div>
+            <div className="experience-content">
+              <div className="experience-topline">
+                <div>
+                  <h3>{item.role}</h3>
+                  <p className="experience-company">{item.company} <span>·</span> {item.location}</p>
+                </div>
+                <span className="experience-date">{item.dates}</span>
+              </div>
+              <p className="experience-summary">{item.description}</p>
+              {item.work && (
+                <div className="experience-projects">
+                  {item.work.map((project) => (
+                    <div className="experience-project" key={project.title}>
+                      <h4>{project.title}</h4>
+                      <p>{project.detail}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
   );
 }
 

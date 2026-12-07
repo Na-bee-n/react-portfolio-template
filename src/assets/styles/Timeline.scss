@@ -1,38 +1,134 @@
-.vertical-timeline span {
-    color: white;
-    font-family: 'Courier Prime', monospace;
+.experience-list {
+  position: relative;
+  display: grid;
+  gap: 18px;
 }
 
-.vertical-timeline p {
-    color: rgb(39, 40, 34);
+.experience-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 20px;
 }
 
-.vertical-timeline-element p {
-    color: rgb(39, 40, 34);
+.experience-marker {
+  position: relative;
+  display: flex;
+  justify-content: center;
 }
 
-.vertical-timeline-element h3 {
-    color: rgb(39, 40, 34);
+.experience-marker::after {
+  position: absolute;
+  top: 13px;
+  bottom: -30px;
+  width: 1px;
+  background: var(--line);
+  content: "";
 }
 
-.vertical-timeline-element h4 {
-    color: rgb(39, 40, 34);
+.experience-card:last-child .experience-marker::after {
+  display: none;
 }
 
-.vertical-timeline-element span {
-    color: rgb(39, 40, 34);
+.experience-marker span {
+  position: relative;
+  z-index: 1;
+  width: 11px;
+  height: 11px;
+  margin-top: 11px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--page-bg);
+  box-shadow: 0 0 0 5px var(--page-bg);
 }
 
-.vertical-timeline-element .vertical-timeline-element-date {
-    color: white;
+.experience-content {
+  padding: 27px 30px 29px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
 }
 
-.svg-inline--fa {
-    color: white;
+.experience-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
 }
 
-@media screen and (max-width: 1170px) {
-    .vertical-timeline-element .vertical-timeline-element-date {
-        color: rgb(39, 40, 34);
-    }
+.experience-topline h3,
+.experience-project h4 {
+  margin: 0;
+  font-size: 1.18rem;
+  letter-spacing: -0.02em;
+}
+
+.experience-company {
+  margin: 7px 0 0;
+  color: var(--accent);
+  font-size: 0.88rem;
+}
+
+.experience-company span {
+  padding: 0 4px;
+  color: var(--text-muted);
+}
+
+.experience-date {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.experience-summary,
+.experience-project p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+.experience-summary {
+  margin: 20px 0 0;
+}
+
+.experience-projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.experience-project h4 {
+  font-size: 0.9rem;
+}
+
+.experience-project p {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 700px) {
+  .experience-card {
+    grid-template-columns: 15px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .experience-content {
+    padding: 22px 18px;
+  }
+
+  .experience-topline {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .experience-projects {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
 }

@@ -1,48 +1,75 @@
-.contact_wrapper svg {
-  font-size: 1em;
-  vertical-align: middle;
-  margin-right: 5px;
+.contact-section {
+  padding-top: 40px;
 }
 
-.contact-form {
-  padding-top: 20px;
-
-  button {
-    float: right;
-    background-color: white;
-    color: #050f0b;
-  }
-
-  button:hover {
-    background-color: #5000ca;
-    color: white;
-  }
-
-  fieldset {
-    background-color: white;
-  }
+.contact-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.75fr);
+  gap: 48px;
+  padding: clamp(26px, 5vw, 56px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 10% 100%, rgba(101, 224, 195, 0.1), transparent 55%),
+    var(--surface);
 }
 
-label {
-  font-size: 1.2rem;
-  font-family: 'DomaineDispNar-Medium', sans-serif;
+.contact-copy h2 {
+  max-width: 550px;
+  margin-top: 12px;
 }
 
-.form-flex {
+.contact-copy > p:not(.eyebrow) {
+  max-width: 540px;
+  margin: 0 0 25px;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  line-height: 1.75;
+}
+
+.contact-details {
+  display: grid;
+  align-content: center;
+  gap: 20px;
+}
+
+.contact-details > a,
+.contact-details > div {
   display: flex;
-  gap: 15px;
-  padding-bottom: 15px;
+  align-items: center;
+  gap: 14px;
+  color: var(--text-primary);
 }
 
-.form-flex .MuiFormControl-root {
-  width: 100%;
+.contact-details > a:hover {
+  color: var(--accent);
 }
 
-form {
-  width: 100% !important;
+.contact-details svg {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 auto;
+  color: var(--accent);
 }
 
-.body-form {
-  width: 100% !important;
-  margin-bottom: 15px !important;
+.contact-details span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.86rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-details small {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 700px) {
+  .contact-panel {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
 }
